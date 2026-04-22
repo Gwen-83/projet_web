@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+
+{% block title %}Réservation{% endblock %}
+
+{% block content %}
+  <div class="box">
+    <h1 class="title">Réservation</h1>
+    <div id="flight-details">Sélectionnez un vol depuis la recherche.</div>
+    <form id="reservation-form" onsubmit="reserveFlight(); return false;">
+      <h2 class="subtitle">Passagers</h2>
+      <div id="passengers-list"></div>
+      <div class="field mt-3">
+        <div class="control">
+          <button type="button" class="button" onclick="addPassenger()">Ajouter passager</button>
+        </div>
+      </div>
+
+      <h2 class="subtitle">Bagages</h2>
+      <div class="field">
+        <label class="label">Nombre de bagages</label>
+        <div class="control">
+          <input class="input" type="number" name="bags" min="0" value="0">
+        </div>
+      </div>
+
+      <div class="field">
+        <div class="control">
+          <button class="button is-primary" type="submit">Confirmer la réservation</button>
+        </div>
+      </div>
+    </form>
+  </div>
+{% endblock %}

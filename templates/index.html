@@ -1,0 +1,204 @@
+{% extends 'base.html' %}
+
+{% block title %}Accueil{% endblock %}
+
+{% block content %}
+  <section class="hero is-primary is-bold">
+    <div class="hero-body">
+      <div class="container">
+        <h1 class="title">Voyages Montpellier — Partez l'esprit léger</h1>
+        <p class="subtitle">Vols, séjours et offres sur-mesure. Les meilleurs tarifs, un service client dédié.</p>
+        <button class="button is-light" onclick="document.getElementById('search-form').scrollIntoView({behavior:'smooth'})">Rechercher un vol</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="search-title">
+    <div class="container">
+      <h2 id="search-title" class="title is-4">Rechercher un vol</h2>
+      <div class="box">
+        <form id="search-form" onsubmit="searchFlights(); return false;">
+          <div class="columns is-multiline">
+            <div class="column is-half-desktop is-full-mobile">
+              <div class="field">
+                <label class="label">Départ</label>
+                <div class="control">
+                  <input class="input" type="text" name="from" placeholder="Ville ou aéroport" required>
+                </div>
+              </div>
+            </div>
+
+            <div class="column is-half-desktop is-full-mobile">
+              <div class="field">
+                <label class="label">Arrivée</label>
+                <div class="control">
+                  <input class="input" type="text" name="to" placeholder="Ville ou aéroport" required>
+                </div>
+              </div>
+            </div>
+
+  <section class="hero is-medium is-primary is-bold" style="background-image: linear-gradient(rgba(10,10,10,0.25), rgba(10,10,10,0.25)), url('https://images.unsplash.com/photo-1502920917128-1aa500764ffe?auto=format&fit=crop&w=1350&q=80'); background-size:cover; background-position:center;">
+    <div class="hero-body">
+      <div class="container">
+        <div class="columns is-vcentered">
+          <div class="column is-7">
+            <h1 class="title has-text-white">Voyages Azur — Partez l'esprit léger</h1>
+            <p class="subtitle has-text-white">Vols, séjours et offres sur-mesure. Les meilleurs tarifs, un service client dédié.</p>
+            <div class="buttons">
+              <button class="button is-light" onclick="document.getElementById('search-form').scrollIntoView({behavior:'smooth'})">Rechercher un vol</button>
+              <a class="button is-info is-outlined has-text-white" href="/fidelite">Programme fidélité</a>
+            </div>
+          </div>
+
+          <div class="column is-5">
+            <div class="box" style="background: rgba(255,255,255,0.95);">
+              <form id="search-form" onsubmit="searchFlights(); return false;">
+                <div class="field">
+                  <label class="label">Itinéraire</label>
+                  <div class="columns is-gapless">
+                    <div class="column">
+                      <div class="control">
+                        <input class="input" type="text" name="from" placeholder="Départ" required>
+                      </div>
+                    </div>
+                    <div class="column">
+                      <div class="control">
+                        <input class="input" type="text" name="to" placeholder="Arrivée" required>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="field is-grouped">
+                  <div class="control is-expanded">
+                    <input class="input" type="date" name="date_depart" required>
+                  </div>
+                  <div class="control is-expanded">
+                    <input class="input" type="date" name="date_return">
+                  </div>
+                </div>
+
+                <div class="field is-grouped is-grouped-multiline">
+                  <div class="control">
+                    <div class="select"><select name="passengers">
+                      <option>1</option>
+                      <option>2</option>
+                      <option>3</option>
+                      <option>4</option>
+                    </select></div>
+                  </div>
+                  <div class="control">
+                    <div class="select"><select name="cabin">
+                      <option>Économique</option>
+                      <option>Premium</option>
+                      <option>Affaires</option>
+                    </select></div>
+                  </div>
+                  <div class="control">
+                    <button class="button is-primary" type="submit">Rechercher</button>
+                  </div>
+                </div>
+              </form>
+              <p class="is-size-7 has-text-grey">Astuces: essayez Paris → New York pour de bonnes promotions.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="title is-4">Destinations populaires</h2>
+      <div class="columns is-multiline">
+        <div class="column is-one-third-desktop is-half-tablet">
+          <div class="card">
+            <div class="card-image">
+              <figure class="image is-4by3">
+                <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=60" alt="Paris">
+              </figure>
+            </div>
+            <div class="card-content">
+              <p class="title is-5">Paris</p>
+              <p>À partir de <strong>59€</strong> — Week-ends et escapades.</p>
+            </div>
+            <footer class="card-footer">
+              <a class="card-footer-item button is-link is-outlined" href="/reservation">Voir les vols</a>
+            </footer>
+          </div>
+        </div>
+
+        <div class="column is-one-third-desktop is-half-tablet">
+          <div class="card">
+            <div class="card-image">
+              <figure class="image is-4by3">
+                <img src="https://images.unsplash.com/photo-1483653364400-eedcfb9f1f88?auto=format&fit=crop&w=800&q=60" alt="New York">
+              </figure>
+            </div>
+            <div class="card-content">
+              <p class="title is-5">New York</p>
+              <p>À partir de <strong>299€</strong> — Escapades urbaines.</p>
+            </div>
+            <footer class="card-footer">
+              <a class="card-footer-item button is-link is-outlined" href="/reservation">Voir les vols</a>
+            </footer>
+          </div>
+        </div>
+
+        <div class="column is-one-third-desktop is-half-tablet">
+          <div class="card">
+            <div class="card-image">
+              <figure class="image is-4by3">
+                <img src="https://images.unsplash.com/photo-1549693578-d683be217e58?auto=format&fit=crop&w=800&q=60" alt="Tokyo">
+              </figure>
+            </div>
+            <div class="card-content">
+              <p class="title is-5">Tokyo</p>
+              <p>À partir de <strong>499€</strong> — Culture et gastronomie.</p>
+            </div>
+            <footer class="card-footer">
+              <a class="card-footer-item button is-link is-outlined" href="/reservation">Voir les vols</a>
+            </footer>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="columns">
+        <div class="column is-two-thirds">
+          <h2 class="title is-4">Pourquoi choisir Voyages Azur ?</h2>
+          <div class="content">
+            <ul>
+              <li><strong>Prix compétitifs</strong> — Recherche d'offres et comparaisons.</li>
+              <li><strong>Assistance 24/7</strong> — Assistance avant, pendant et après le voyage.</li>
+              <li><strong>Flexibilité</strong> — Modifications simples et options d'assurance.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="column">
+          <h2 class="title is-5">Contact</h2>
+          <p>Support: <a href="mailto:contact@voyagesazur.example">contact@voyagesazur.example</a></p>
+          <p>Téléphone: +33 1 23 45 67 89</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="title is-4">Recevez nos offres</h2>
+      <form id="newsletter-form" onsubmit="alert('Merci — fonctionnalité démo'); return false;" class="field has-addons">
+        <div class="control is-expanded">
+          <input class="input" type="email" name="email" placeholder="votre@email.com" required>
+        </div>
+        <div class="control">
+          <button class="button is-primary" type="submit">S'abonner</button>
+        </div>
+      </form>
+      <p class="is-size-7 mt-3">*Tarifs indicatifs, soumis à disponibilité.</p>
+    </div>
+  </section>
+{% endblock %}

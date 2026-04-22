@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+
+{% block title %}Billet{% endblock %}
+
+{% block content %}
+  <div class="box">
+    <h1 class="title">Billet</h1>
+    <div id="ticket-info">Détails du billet généré.</div>
+    <div class="mt-4">
+      <button class="button is-primary" onclick="downloadTicket()">Télécharger le billet</button>
+    </div>
+  </div>
+{% endblock %}
